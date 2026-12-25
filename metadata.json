@@ -1,0 +1,6 @@
+{
+  "name": "淡水河岸搶地盤 — Tamsui Harbor Turf War",
+  "description": "專為 3:2 橫向平板打造的 3D 雙人面對面搶地盤派對遊戲，在淡水夕陽與紅毛城、情人橋畔駕駛塗鴉車展開 60 秒河岸爭奪戰。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
